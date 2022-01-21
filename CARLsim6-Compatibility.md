@@ -14,4 +14,4 @@
 | Ubuntu 20.04 | 11.5 | RTX 3090  | | :heavy_check_mark: |
 
 
-GPUs: https://developer.nvidia.com/cuda-gpus
+NVIDIA CUDA GPUs and Compute Capability: https://developer.nvidia.com/cuda-gpus
