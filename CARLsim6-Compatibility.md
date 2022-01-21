@@ -1,6 +1,6 @@
 ### CARLsim6 Installation Test Result
 
-| System | CUDA | GPU | Commit  |   Result |
+| System | CUDA | GPU^1 | Commit  |   Result |
 | :---: | :---: |  :---: |  :---: |  :---: |  
 | Ubuntu 20.04 | 11.2 | RTX 3090  |  612e5c6 | :heavy_check_mark: |
 | Ubuntu 20.04 | 11.4 | GTX 780   |  612e5c6 | :heavy_check_mark: |
@@ -12,3 +12,6 @@
 | Ubuntu 20.04 | 11.5 | TitanXp | | :heavy_check_mark:  |
 | Ubuntu 20.04 | 11.5 | GTX 1080Ti | | :heavy_check_mark: |
 | Ubuntu 20.04 | 11.5 | RTX 3090  | | :heavy_check_mark: |
+
+__
+[](https://developer.nvidia.com/cuda-gpus)
