@@ -12,6 +12,8 @@
 | Ubuntu 20.04 | 11.5 | TitanXp | | :heavy_check_mark:  |
 | Ubuntu 20.04 | 11.5 | GTX 1080Ti | | :heavy_check_mark: |
 | Ubuntu 20.04 | 11.5 | RTX 3090  | | :heavy_check_mark: |
+| Ubuntu 18.04 | 11.4 | GTX 780   |  612e5c6 | :heavy_check_mark: |
+| Ubuntu 18.04 | 11.4 | GTX 1080Ti   |  612e5c6 | :heavy_check_mark: |
 
 
 GPUs and Compute Capability: https://developer.nvidia.com/cuda-gpus
