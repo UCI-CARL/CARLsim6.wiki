@@ -14,6 +14,7 @@
 | Ubuntu 20.04 | 11.5 | RTX 3090  | | :heavy_check_mark: |
 | Ubuntu 18.04 | 11.4 | GTX 780   |  612e5c6 | :heavy_check_mark: |
 | Ubuntu 18.04 | 11.4 | GTX 1080Ti   |  612e5c6 | :heavy_check_mark: |
+| Jetson Nano | 10.2 | Integrated   |  d6e1bfd | :heavy_check_mark: |
 
 
 GPUs and Compute Capability: https://developer.nvidia.com/cuda-gpus
