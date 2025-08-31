@@ -82,7 +82,7 @@ Clone the latest most stable version of google tests:
 
 `make install`
 
-## Build and Install CARLsim6
+## 3. Build and Install CARLsim6
 
 Run the following:
 
